@@ -260,12 +260,12 @@
     "id": "nbe-65-200-205",
     "name": "NBE 65-200/205",
     "category": "endsuction",
-    "description": "Консольный насос NBE 65-200/205. Насос и сменный привод MGE100LD указаны отдельными позициями.",
+    "description": "Консольный насос Grundfos NBE 65-200/205.",
     "price": 87400000,
     "priceType": "sale",
     "preliminary": true,
     "source": "https://gidropump.uz/",
-    "sourceName": "Gidro Pump Servis · КП, предоставленное владельцем",
+    "sourceName": "Коммерческое предложение поставщика",
     "checkedAt": "2026-09-17",
     "sourceUpdatedAt": "2025-08-18",
     "specs": {
@@ -276,7 +276,7 @@
     "relatedProductIds": [
       "mge100ld-component"
     ],
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-12",
     "image": "/images/products/nbe-65-200-205.jpg",
     "imageNote": "Фото серии NBE 65-200/205. Исполнение и комплектация могут отличаться."
   },
@@ -284,12 +284,12 @@
     "id": "mge100ld-component",
     "name": "MGE100LD 4-FF215-JA",
     "category": "controls",
-    "description": "Электропривод Grundfos MGE с частотным регулированием. Отдельная позиция для замены; исполнение и совместимость сверяются по заводской табличке.",
+    "description": "Электропривод Grundfos MGE100LD с частотным регулированием.",
     "price": 82600000,
     "priceType": "sale",
     "preliminary": true,
     "source": "https://gidropump.uz/",
-    "sourceName": "Gidro Pump Servis · КП, предоставленное владельцем",
+    "sourceName": "Коммерческое предложение поставщика",
     "checkedAt": "2026-09-17",
     "sourceUpdatedAt": "2025-08-18",
     "specs": {
@@ -297,11 +297,11 @@
       "Тип": "Электропривод с частотным регулированием",
       "Комплектность": "По полному коду и заводской табличке"
     },
-    "priceNote": "Предварительная цена отдельного узла с НДС 12%. Насос в эту стоимость не включён.",
+    "priceNote": "Предварительная цена электропривода с НДС 12%. Насос в эту стоимость не включён.",
     "relatedProductIds": [
       "nbe-65-200-205"
     ],
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-12",
     "image": "/images/products/mge100ld-component.jpg",
     "imageNote": "Фото серии MGE100LD. Исполнение и фланец сверяются по заводской табличке."
   },
