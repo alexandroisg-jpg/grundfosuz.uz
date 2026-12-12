@@ -34,7 +34,7 @@ export default async function ProductPage({ params }: Props) {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(productStructuredData(p)) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbs) }} />
-    <div className="topline"><div className="container topline-inner"><span>Узбекистан</span><span>Промышленные насосы · Запчасти · Автоматика</span><a href="tel:+998909008805" className="top-phone">+998 90 900 88 05</a></div></div>
+    <div className="topline"><div className="container topline-inner"><span>Узбекистан</span><span>Промышленные насосы · Запчасти · Автоматика</span><a href="tel:+998909687772" className="top-phone">+998 90 968 77 72</a></div></div>
     <header className="header"><div className="container header-inner product-page-header">
       <a href="/" className="brand" aria-label="Grundfos Uzbekistan UZ — главная"><strong>GRUNDFOS<span className="brand-slashes" aria-hidden="true">〳</span></strong><span>UZBEKISTAN <b>UZ</b></span><small className="brand-note">Независимый каталог</small></a>
       <a href="/" className="product-back">← Каталог оборудования</a>
@@ -52,8 +52,8 @@ export default async function ProductPage({ params }: Props) {
           <p className="product-page-description">{p.description}</p>
           <div className="product-page-price"><span>{p.price === null ? 'Стоимость исполнения' : p.preliminary ? 'Предварительная цена' : p.priceType === 'reference' ? 'Справочная цена' : 'Цена'}</span><strong>{priceText(p)}</strong><p>{priceNotice(p)}</p></div>
           {separateItems.length > 0 && <aside className="separate-items"><strong>Отдельная позиция</strong>{separateItems.map(item => <a href={productPath(item)} key={item.id}><span>{item.name}</span><b>{priceText(item)}</b></a>)}<p>У каждой позиции своя цена. Стоимость другой позиции не включена.</p></aside>}
-          <div className="product-page-actions"><a href="tel:+998909008805" className="primary-button">Уточнить цену и поставку</a><a href={'/?product=' + p.id} className="product-back">Открыть подбор и добавить в список →</a></div>
-          <p className="product-page-phone">Подбор оборудования: <a href="tel:+998909008805">+998 90 900 88 05</a></p>
+          <div className="product-page-actions"><a href="tel:+998909687772" className="primary-button">Уточнить цену и поставку</a><a href={'/?product=' + p.id} className="product-back">Открыть подбор и добавить в список →</a></div>
+          <p className="product-page-phone">Подбор оборудования: <a href="tel:+998909687772">+998 90 968 77 72</a></p>
         </section>
       </div>
       <div className="product-page-details">
@@ -62,6 +62,6 @@ export default async function ProductPage({ params }: Props) {
       </div>
       {related.length > 0 && <section className="product-related"><h2>Другие модели этой категории</h2><div>{related.map(other => <a key={other.id} href={productPath(other)}><strong>{other.name}</strong><span>{priceText(other)}</span>{other.preliminary && <small>Предварительная цена</small>}</a>)}</div></section>}
     </main>
-    <footer className="product-page-footer"><div className="container"><strong>GRUNDFOS UZBEKISTAN UZ</strong><p>Независимый каталог промышленного оборудования. Не является официальным сайтом или подтверждённым дилером Grundfos.</p><a href="/">Все модели и цены</a><a href="tel:+998909008805">+998 90 900 88 05</a></div></footer>
+    <footer className="product-page-footer"><div className="container"><strong>GRUNDFOS UZBEKISTAN UZ</strong><p>Независимый каталог промышленного оборудования. Не является официальным сайтом или подтверждённым дилером Grundfos.</p><a href="/">Все модели и цены</a><a href="tel:+998909687772">+998 90 968 77 72</a></div></footer>
   </>;
 }
